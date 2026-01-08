@@ -12,7 +12,7 @@ tmp=2
 mp_pose = mp.solutions.pose
 pose = mp_pose.Pose(static_image_mode=True, min_detection_confidence=0.3, model_complexity=2)
 mp_drawing = mp.solutions.drawing_utils 
-
+#8.1.26
 def detectPose(image, pose, display=True):
     output_image = image.copy()
     imageRGB = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
@@ -175,4 +175,5 @@ while camera_video.isOpened():
 camera_video.release()
 cv2.destroyAllWindows()
 #yolo_call()
+
 #alert()  
